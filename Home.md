@@ -11,6 +11,10 @@ cd | Set-Location | cd | Vaihtaa hakemistoa, esim. `cd C:\Users\Adm` `.` on nyky
 rd | Remove-Item | rd| Poistaa hakemiston, esim. `rd huuhaa`
 dir | Get-ChildItem | ls | Näyttää hakemiston sisällön, esim. `dir C:\Users\Adm\Pictures`
 type | Get-Content | cat | Tulostaa tekstitiedostojen sisällön, esim. `type requirements.txt`
+copy | Copy-Item | cp | Kopioi tiedoston toiseen hakemistoon, esim. `Copy requirements.txt C:\Varmistukset\requirements.old`
+del | Remove-Item | rm | Poistaa tiedoston , esim. `del requirements.txt`
+
+> :warning: Samasta PowerShell komentosovelmasta (Commandlet) saattaa olla useita aliaksia. Esimerkiksi Remo-Item poistaa sekä hakemistoja että tiedostoja. Siksi siihen on tehty aliakset sekä tiedoston että hakemiston poistamista varten. Alkuperäisessä DOS-käyttöjärjestelmässä tarvittiin erilliset komennot tiedoston ja kansion poistamiseen. 
 
 
 
