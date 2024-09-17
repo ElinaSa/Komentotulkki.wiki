@@ -31,6 +31,10 @@ Komentotulkissa, PowerShell-skripteissä ja Linux-terminaalissa käytetään ohj
 `~ `| kotihakemisto | home directory | Windows: käyttäjän profiilipolku, Linux: käyttäjän Home-kansio
 `$ `| dollari | dollar | muuttujan tunniste, esim. `$FileName`
 `&` | et-merkki | and sign | ulkoisten ohjelmien suoritus, esim. `& Notepad.exe`
+`/` | kauttaviiva | slash | hakemistoerotin Linux ja html-ohjelmointi, DOS-komentojen valitsimet
+`\` | kenoviiva | backslash | hakemistoerotin Windows
+
+> :reminder_ribbon: Graafisessa käyttäliittymässä hakemistoja (directory) kutsutaan kansioiksi (folder). Ohjelmien dokumentaatiossa pitäisi käyttää kansio-termiä vain käyttöliittymästä puhuttaessa ja hakemisto-termiä muualla.
 
 
 
