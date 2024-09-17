@@ -6,7 +6,13 @@ Nykyisin Windows-käyttöjärjestelmän mukana tulee oma ohjelmointikieli, jonka
 
 | CMD / DOS | Powershell | Linux (/ Unix)| Tarkoitus |
 |---|---|---|---|
-md | md | mkdir| Luo uuden hakemiston esim. `md libraries`
+md | mkdir | mkdir| Luo uuden hakemiston, esim. `md libraries`
 cd | Set-Location | cd | Vaihtaa hakemistoa, esim. `cd C:\Users\Adm` `.` on nykyinen hakemisto, `..` on ylemmän tason hakemisto.
+rd | Remove-Item | rd| Poistaa hakemiston, esim. `rd huuhaa`
+dir | Get-ChildItem | ls | Näyttää hakemiston sisällön, esim. `dir C:\Users\Adm\Pictures`
+type | Get-Content | cat | Tulostaa tekstitiedostojen sisällön, esim. `type requirements.txt`
+
+
+
 
 
